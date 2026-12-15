@@ -1,0 +1,25 @@
+# Build output of the GL app
+switch-gl/build/
+switch-gl/*.elf
+switch-gl/*.nro
+switch-gl/*.nacp
+switch-gl/*.map
+*.o
+*.d
+
+# Local work files: not part of the release source
+switch-gl/PLAN.md
+switch-gl/tools/
+switch-poc/
+
+# Board dumps and other local output
+switch-gl/tools/dump/
+dump-boards
+tiles-*.txt
+
+# The web game. It is the read-only reference, not part of this repo (140 MB).
+src-repo/
+
+# Tool and editor state
+.freebuff/
+.cloud-attachments/
